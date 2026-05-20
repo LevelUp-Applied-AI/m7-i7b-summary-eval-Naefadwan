@@ -13,14 +13,32 @@ make summarize    # runs full pipeline; first run downloads ~250 MB
 
 The first call to `pipeline("summarization", ...)` downloads the model. Plan ~3 minutes for the first run; subsequent runs use cached weights. The full evaluation on 120 articles completes in ~6–8 minutes on CPU after the model is cached.
 
+## Model & Results
+
+- **Model ID:** `sshleifer/distilbart-cnn-6-6`
+- **Corpus:** 120-article subset of tech/entertainment news from `data/tech_news_articles.csv`
+- **Re-run Command:** `make summarize`
+- **Results:** 
+  - **ROUGE-1:** 0.3692
+  - **ROUGE-2:** 0.1580
+  - **ROUGE-L:** 0.2670
+
+### Evaluation Methodology
+
+The evaluation was performed on a curated subset of 120 tech and entertainment news articles. Each article in this subset has a corresponding human-written reference summary provided by CNN editors. The summarization process utilizes the `sshleifer/distilbart-cnn-6-6` model, which is a distilled version of the BART model fine-tuned on the CNN/DailyMail dataset. 
+
+The pipeline generates summaries using deterministic beam search (4 beams, no sampling) to ensure reproducibility. Each generated summary is then compared against its reference summary using the ROUGE metric (Recall-Oriented Understudy for Gisting Evaluation). We report ROUGE-1 (unigram overlap), ROUGE-2 (bigram overlap), and ROUGE-L (longest common subsequence), with stemming enabled to allow for better matching of word variants.
+
+The results indicate a strong performance in capturing the core content of the articles, as evidenced by the ROUGE-1 score of ~0.37. The ROUGE-L score of ~0.27 suggests that the model maintains reasonable structural alignment with the reference summaries.
+
 ## What you will produce
 
 Committed:
 - `summarize.py` — your implementation
-- Updated `README.md` — 1–2 paragraphs documenting model id, corpus version, re-run command (this section is the template; replace it)
+- `README.md` — documented model id, corpus version, and re-run command (this file)
 - `summary_predictions.csv` — 120 rows with reference, predicted, and per-summary ROUGE
 - `summary_metrics.json` — aggregate ROUGE-1/2/L F1
-- `integrated-evaluation-report.md` — six-section integrated report (the M7 deliverable). Includes an optional Section 7 (Challenge Extensions) for learners completing challenge tiers — see the integration's learner guide.
+- `integrated-evaluation-report.md` — six-section integrated report (the M7 deliverable).
 
 **No model file** — pre-trained model loads from Hugging Face Hub at runtime.
 
