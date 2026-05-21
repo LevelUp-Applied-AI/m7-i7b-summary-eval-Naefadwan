@@ -1,4 +1,21 @@
 qid,article_id,question,gold_answer,gold_evidence_in_article
-EX_01,REPLACE_WITH_ARTICLE_ID_FROM_tech_news_articles_csv,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD_AS_LITERAL_SUBSTRING_OF_ARTICLE,REPLACE_WITH_~1_SENTENCE_FROM_ARTICLE_CONTAINING_THE_ANSWER
-EX_02,REPLACE_WITH_ARTICLE_ID,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD,REPLACE_WITH_EVIDENCE_SENTENCE
-EX_03,REPLACE_WITH_ARTICLE_ID,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD,REPLACE_WITH_EVIDENCE_SENTENCE
+Q01,NEWS_0144,In which country were the 2006 local government elections held?,Senegal,"During the 2006 local government elections in Senegal, Radio Sud used reporters and correspondents with cell phones to call in what they saw."
+Q02,NEWS_0144,Which former United Nations official said cell phones make it difficult to cheat in elections?,Kofi Annan,"Former United Nations Secretary-General Kofi Annan said many African nations now had a ""very open society"" and the increasing success of elections owed a lot to the existence of mobile phones."
+Q03,NEWS_0144,Why did Robert Mugabe delay announcing Zimbabwe election results?,parallel reporting,"Parallel reporting was important in Zimbabwe. It kept them from coming straight out and reporting a false result."
+Q04,NEWS_0144,What organization does Bob LaGamma lead?,Council for a Community of Democracies,"Bob LaGamma, executive director of Council for a Community of Democracies, said the 2007 Nigerian election was another example of technology being used effectively."
+Q05,NEWS_0368,How long was Twitter offline on Wednesday morning?,90 minutes,"So it was big news when Twitter was offline for 90 minutes  Wednesday morning."
+Q06,NEWS_0368,Which U.S. department created the predecessor to today's Internet?,Department of Defense,"Decades ago, when the Department of Defense was creating the predecessor to today's Internet, one of the main goals was to create a communications system that could endure catastrophic disasters."
+Q07,NEWS_0368,What kind of disasters was the early Internet designed to survive?,catastrophic disasters,"one of the main goals was to create a communications system that could endure catastrophic disasters."
+Q08,NEWS_0982,At what age did Luciano Pavarotti die?,71,"Luciano Pavarotti died Thursday at the age of 71 after suffering from pancreatic cancer."
+Q09,NEWS_0982,Where is Reynaldo O. Arcilla from?,Philippines,"Reynaldo O. Arcilla, Philippines  Even Mt. Etna wept when Luciano Pavarotti, one of the greatest opera singers of all time, died."
+Q10,NEWS_0337,By what percent did News Corporation's quarterly profits slide?,47 percent,"News Corporation announced a 47 percent slide in quarterly profits to $755 million"
+Q11,NEWS_0337,Who directs the Nieman Journalism Lab at Harvard University?,Joshua Benton,"Joshua Benton, Director of the Nieman Journalism Lab at Harvard University, said Murdoch was not the only executive looking to generate new income streams from online content."
+Q12,NEWS_0337,How much did the Boston Globe expect to lose in 2009 without major cuts?,$85 million,"the Globe was expected to lose $85 million in 2009 if it did not make major cuts."
+Q13,NEWS_0628,What percentage of Google's 2008 revenue came from keyword text ads?,97 percent,"Google pulled in $22 billion in revenue in 2008, 97 percent of which came tiny text ads bought by the keyword and placed next to search results or on pages around the web."
+Q14,NEWS_0628,What is the name of Microsoft's new search engine?,Bing,"Microsoft unveiled its new search engine Bing, which it hopes will steal market share from Google"
+Q15,NEWS_0628,What profit did Microsoft make on business applications over the last nine months?,$9.3 billion,"Microsoft sold $14.3 billion worth of Microsoft Word and PowerPoint and other business applications over the last nine months, making a profit of $9.3 billion."
+Q16,NEWS_0147,How many Iraqis have fled their homes according to the article?,4.2 million,"More than 4.2 million Iraqis have fled their homes, around 2 million to neighboring states, mostly Syria and Jordan, and another 2.2 million displaced inside Iraq."
+Q17,NEWS_0147,What percentage of internally displaced Iraqis are under age 12?,58 percent,"This visit to Iraq is focusing on the problems of the internally displaced, 58 percent of whom are under age 12."
+Q18,NEWS_0559,Which UK tabloid is accused of illegally hacking phones?,News of the World,"reporters and staff of the News of the World tabloid during one month in 2006."
+Q19,NEWS_0559,How much did the News of the World pay Gordon Taylor to settle his case?,"more than £400,000","The tabloid paid Taylor more than £400,000 ($800,000 at the time) to settle the case, the Guardian said."
+Q20,NEWS_0222,Who invented EpiSurveyor?,Joel Selanikio,"Selanikio invented EpiSurveyor in 2003, after he and American Red Cross technologist Rose Donna began searching for a more efficient way to gather data on immerging diseases."

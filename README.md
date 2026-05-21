@@ -13,16 +13,34 @@ make summarize    # runs full pipeline; first run downloads ~250 MB
 
 The first call to `pipeline("summarization", ...)` downloads the model. Plan ~3 minutes for the first run; subsequent runs use cached weights. The full evaluation on 120 articles completes in ~6–8 minutes on CPU after the model is cached.
 
+## Implementation
+
+**Summarization model:** [`sshleifer/distilbart-cnn-6-6`](https://huggingface.co/sshleifer/distilbart-cnn-6-6) (DistilBART, CNN/DailyMail fine-tune). Loaded at runtime via Hugging Face `pipeline("summarization", ...)`. Generation is deterministic: `do_sample=False`, `num_beams=4`, `max_length=120`, `min_length=30`.
+
+**Corpus:** 120-article evaluation subset from [glnmario/news-qa-summarization](https://huggingface.co/datasets/glnmario/news-qa-summarization) (CNN tech/entertainment slice, March 2026 course snapshot). Full 1,033-article pool in `data/tech_news_articles.csv`; references in `data/tech_news_summaries_reference.csv`.
+
+**Re-run (full integration eval):**
+
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+make summarize          # writes summary_predictions.csv + summary_metrics.json
+```
+
+From repo root with an existing venv: `make summarize` or `python summarize.py`. First run downloads ~250 MB of weights; ~6–8 minutes on CPU for 120 articles after cache (faster on GPU).
+
+**Thursday stretch (summarize-then-QA):** `python stretch/thursday/pipeline_compose.py` — uses DistilBERT QA (`distilbert-base-cased-distilled-squad`) plus the same distilbart summarizer; writes `stretch/thursday/compose_predictions.csv` and `compose_metrics.json`.
+
 ## What you will produce
 
 Committed:
-- `summarize.py` — your implementation
-- Updated `README.md` — 1–2 paragraphs documenting model id, corpus version, re-run command (this section is the template; replace it)
+- `summarize.py` — summarization pipeline implementation
+- `README.md` — model, corpus, and re-run documentation (this file)
 - `summary_predictions.csv` — 120 rows with reference, predicted, and per-summary ROUGE
 - `summary_metrics.json` — aggregate ROUGE-1/2/L F1
 - `integrated-evaluation-report.md` — six-section integrated report (the M7 deliverable). Includes an optional Section 7 (Challenge Extensions) for learners completing challenge tiers — see the integration's learner guide.
 
-**No model file** — pre-trained model loads from Hugging Face Hub at runtime.
+**No model file** — pre-trained models load from Hugging Face Hub at runtime.
 
 ## Data
 
