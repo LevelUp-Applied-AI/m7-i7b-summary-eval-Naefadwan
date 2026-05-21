@@ -1,0 +1,21 @@
+qid,question,strategy_a_pred,strategy_b_pred,gold_answer,strategy_a_em,strategy_a_f1,strategy_b_em,strategy_b_f1
+Q01,In which country were the 2006 local government elections held?,Senegal,African,Senegal,1,1.0,0,0.0
+Q02,Which former United Nations official said cell phones make it difficult to cheat in elections?,Robert Mugabe,Kofi Annan,Kofi Annan,0,0.0,1,1.0
+Q03,Why did Robert Mugabe delay announcing Zimbabwe election results?,positive developments brought by cell phones and other communication technology,lack of some other technologies,parallel reporting,0,0.0,0,0.0
+Q04,What organization does Bob LaGamma lead?,Council for a Community of Democracies,cell phones are helping many states to progress towards fair and fair elections,Council for a Community of Democracies,1,1.0,0,0.0
+Q05,How long was Twitter offline on Wednesday morning?,90 minutes,enormous number of users,90 minutes,1,1.0,0,0.0
+Q06,Which U.S. department created the predecessor to today's Internet?,Department of Defense,Twitter,Department of Defense,1,1.0,0,0.0
+Q07,What kind of disasters was the early Internet designed to survive?,nuclear attack,no central point of failure,catastrophic disasters,0,0.0,0,0.0
+Q08,At what age did Luciano Pavarotti die?,71,71,71,1,1.0,1,1.0
+Q09,Where is Reynaldo O. Arcilla from?,Philippines,Luciano Pavarotti,Philippines,1,1.0,0,0.0
+Q10,By what percent did News Corporation's quarterly profits slide?,47 percent,advertising revenues,47 percent,1,1.0,0,0.0
+Q11,Who directs the Nieman Journalism Lab at Harvard University?,Joshua Benton,Rupert Murdoch,Joshua Benton,1,1.0,0,0.0
+Q12,How much did the Boston Globe expect to lose in 2009 without major cuts?,$ 85 million,advertising revenues,$85 million,1,1.0,0,0.0
+Q13,What percentage of Google's 2008 revenue came from keyword text ads?,97,billions,97 percent,0,0.6666666666666666,0,0.0
+Q14,What is the name of Microsoft's new search engine?,Bing,Office 10,Bing,1,1.0,0,0.0
+Q15,What profit did Microsoft make on business applications over the last nine months?,$ 9. 3 billion,pull in their billions,$9.3 billion,0,0.4,0,0.0
+Q16,How many Iraqis have fled their homes according to the article?,375,4.2 million,4.2 million,0,0.0,1,1.0
+Q17,What percentage of internally displaced Iraqis are under age 12?,375,2 million,58 percent,0,0.0,0,0.0
+Q18,Which UK tabloid is accused of illegally hacking phones?,Britain ' s News of the World tabloid,Gwyneth Paltrow,News of the World,0,0.6666666666666666,0,0.0
+Q19,How much did the News of the World pay Gordon Taylor to settle his case?,"£400, 000",British lawmakers demand answers,"more than £400,000",0,0.0,0,0.0
+Q20,Who invented EpiSurveyor?,Dr. Joel Selanikio,Kenyan health workers,Joel Selanikio,0,0.8,0,0.0
